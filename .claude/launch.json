@@ -2,6 +2,12 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["start", "--", "--no-open"],
+      "port": 3000
+    },
+    {
       "name": "serve-site",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "serve", "--", "--no-open"],
