@@ -19,6 +19,21 @@ Official Docusaurus site for the **External Integration Module for D365FO** — 
 
 When Denis proposes a correction or wording, do not just execute it verbatim — first analyse whether it is the best approach. If a better alternative exists, present it with reasoning (or implement it and explain the choices made); polished blends of his drafts are welcome.
 
+## Updating a doc page
+
+Pattern used to expand the message-type pages (`docs/message-types/*`). Pull from **three sources**:
+
+1. **Blog post** — the matching tutorial on denistrunin.com (markdown at `C:\GitHub\denistrunin-blog\src\posts`, tag `Integration`). Source of the narrative and the screenshots. Copy PNGs into `docs/<section>/img/` with kebab-case names, and look at each image before writing its caption.
+2. **Public repo** — the framework at `C:\GitHub\XppTools` (`DEVTutorial/DEVExternalIntegration` base classes, `DEVExternalIntegrationSamples` samples). Base code examples on these real, public classes and link them on GitHub — no `My…` placeholder names.
+3. **Private repo** — the client model at `C:\Users\denis\OneDrive\Projects\Blundstone\Code\BLU_Extension`. Analyse it for extra real-world variants the public samples lack (e.g. bulk export to Service Bus), but **anonymise** — never publish client names (`BLU_`, AusPost, Shopify, Magento, RSEA, carrier codes).
+
+Writing:
+
+- **Simple language** — short sentences, plain words, bold the key terms, no redundancy.
+- **Structure** — concise *How it works* → *Setting up and running* (screenshots) → *Building the class* (one shared skeleton, then the per-variant deltas) → *Tutorial* link.
+- Use ` ```xpp ` code fences. Do **not** use `{#custom-id}` heading anchors — this project's MDX rejects them; rely on auto-slugs.
+- Preview live edits with the `dev` launch config (hot reload); `serve-site` only serves the last `npm run build`. Always finish with `npm run build` to validate links.
+
 ## Key decisions
 
 - Docs describe the module (forms → connectors → document types) and **link** to blog tutorials on denistrunin.com — never copy posts. All 12 integration posts listed in `docs/resources.md`.
