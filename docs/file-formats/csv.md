@@ -224,7 +224,7 @@ void exportRecord(CustInvoiceJour _custInvoiceJour)
 
     while select custInvoiceTrans
         order by LineNum
-        where custInvoiceTrans.InvoiceId == _custInvoiceJour.InvoiceId
+        where custInvoiceTrans.ParentRecId == _custInvoiceJour.RecId
     {
         lineCounter++;
         totalQty += custInvoiceTrans.Qty;
