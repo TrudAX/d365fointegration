@@ -1,12 +1,20 @@
 ---
 sidebar_position: 9
-title: Support
-description: How to report issues, ask questions, and contribute to the External Integration Module.
+title: Support and contributing
+description: Version history, how to report issues, ask questions, and contribute to the External Integration Module.
 ---
 
-# Support
+# Support and contributing
 
-The External Integration Module is free and open source. Support is community-based, centred on GitHub.
+The External Integration Module is free and open source, and support is community-based on GitHub. Contributions are welcome — for example, new connectors, new sample document types, or integrating the export module with Data Management / ER engines. If you have working code to share, open a pull request to [TrudAX/XppTools](https://github.com/TrudAX/XppTools), or an issue first to discuss the approach.
+
+## Version history
+
+To see what changed and when, use the commit history of the module folder:
+
+**[Version history — DEVTutorial/DEVExternalIntegration commits](https://github.com/TrudAX/XppTools/commits/master/DEVTutorial/DEVExternalIntegration)**
+
+To update an existing installation, download the current source and copy the changed elements into your submodels, as described in [Getting started](./getting-started.md#installation).
 
 ## Report an issue
 
@@ -25,7 +33,3 @@ Questions and feature ideas are welcome in the same [issue tracker](https://gith
 ## Documentation feedback
 
 If a page on this site is wrong or unclear, open an issue in the site's own repository: [TrudAX/d365fointegration](https://github.com/TrudAX/d365fointegration/issues) — documentation issues are kept separate from framework code issues.
-
-## Contributing
-
-Pull requests to [TrudAX/XppTools](https://github.com/TrudAX/XppTools) are welcome — for example, new connectors, new sample document types, or integrating the export module with Data Management / ER engines. If you have working code to share, open a PR or an issue to discuss it first.

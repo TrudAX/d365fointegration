@@ -23,7 +23,7 @@ The framework consists of the following models, located in the `DEVTutorial` fol
 
 ## Installation
 
-Download the source code from the [GitHub repository](https://github.com/TrudAX/XppTools) into the Temp directory on the DEV VM.
+Download the source code from the [GitHub repository](https://github.com/TrudAX/XppTools) into the Temp directory on the DEV VM. The [commit history](https://github.com/TrudAX/XppTools/commits/master/DEVTutorial/DEVExternalIntegration) shows what changed and when.
 
 For External integration, the recommended approach is to create **submodels in your main project model**:
 
