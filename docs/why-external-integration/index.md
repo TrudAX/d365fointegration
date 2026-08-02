@@ -11,7 +11,7 @@ Where the framework has advantages over each standard tool:
 
 | Standard tool | External Integration adds | Details |
 |---|---|---|
-| **Data Management Framework (DMF)** | Custom transaction control, document linked to the original file, business logic not tied to data entities, a standard approach to error types | [vs DMF](./vs-dmf.md) |
+| **Data Management Framework (DMF)** | Custom transaction control, document linked to the original file, business logic not tied to data entities, no external scheduler to maintain | [vs DMF](./vs-dmf.md) |
 | **Business Events** | Document created at export time, messages unique per document, response processing, full logs including successes | [vs Business Events](./vs-business-events.md) |
 | **Data Events** | Field- and record-level filtering, no 40x slowdown of the source transaction, a status per exported record | [vs Data Events](./vs-data-events.md) |
 | **Message Processor** | Unlimited batch tasks, line-level statistics, tracing to resulting records, manual processing, testing support, processing flexibility, any format | [vs Message Processor](./vs-message-processor.md) |
