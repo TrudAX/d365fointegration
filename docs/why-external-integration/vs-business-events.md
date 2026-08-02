@@ -22,4 +22,6 @@ Every confirmed purchase order must be pushed to an external web service, with a
 
 Evidence: [Event-based exports to external web services](https://denistrunin.com/integration-outboundweb) — includes tracing a "successful" call that the receiver actually lost, which is not detectable with Business Events.
 
+**Data events** — the table-change subscriptions built on the same infrastructure — have their own problem: they cannot be filtered and they slow the source transaction down significantly. See [vs Data Events](./vs-data-events.md).
+
 Business Events also do not cover **periodic bulk exports** — see the [Outbound Periodic message type](../message-types/outbound-periodic.md) for how the framework handles those, including no-code SQL exports.

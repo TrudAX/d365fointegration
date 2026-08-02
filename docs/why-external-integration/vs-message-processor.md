@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 title: vs Message Processor
 description: A capability-by-capability comparison of the External Integration Module with the standard D365FO Message Processor framework.
 ---
