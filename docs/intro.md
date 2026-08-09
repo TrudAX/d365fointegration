@@ -26,17 +26,20 @@ Writing the class is not the hard part either. The provided samples come from re
 
 ## How it works
 
-Every integration built with the framework follows the same four-step model:
+At a technical level, every integration built with the framework follows the same four-part model:
 
 1. **Design** — gather the requirements with the sample [questionnaire](https://github.com/TrudAX/TRUDScripts/blob/master/Documents/Integration/Integration%20Data%20Flow%20Requirements.md), then pick one of the ready-to-use templates: *Inbound*, *Outbound Event-based*, *Outbound Periodic*, or *Service-based*.
 2. **Load data** — use a sample [connector](./connectors/index.md): Azure Service Bus, SFTP, Azure File Share, REST API, AI (LLM), or manual upload.
 3. **Process data** — import documents from CSV, Excel, XML, JSON, or PDF using sample implementations for sales lines, ledger journals, purchase lines, and vendors. See [Message types](./message-types/index.md) and [File formats](./file-formats/index.md).
 4. **Test** — run any document manually without a connector, and measure throughput with the built-in performance test (up to 1 million journal lines).
 
+For the complete project lifecycle — from the first business discussion through mapping, development, testing, and performance validation — follow [How to build a D365FO integration](./build-d365fo-integration.md).
+
 At the centre of the design is a **message**: every inbound file, queue item, or API response becomes a record in the *Incoming messages* table with an attached payload, a status, staging data, and a processing log. Outbound documents are tracked the same way in export logs. This is what makes the integrations transparent to operate: a support engineer can see, download, reprocess, or cancel any message from the UI.
 
 ## Where to go next
 
+- [How to build a D365FO integration](./build-d365fo-integration.md) — a five-step guide for business and technical teams.
 - [Getting started](./getting-started.md) — install the models and run a first test import.
 - [Why External Integration](./why-external-integration/index.md) — comparison with DMF, Business Events, and Message Processor.
 - [Forms reference](./forms/setup/index.md) — every form in the module, explained.
