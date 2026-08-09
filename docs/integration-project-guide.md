@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
-title: How to build a D365FO integration
+title: Integration project guide
 description: A five-step guide for planning, mapping, building, testing, and measuring a D365FO integration with the External Integration framework.
 ---
 
-# How to build a D365FO integration
+# Integration project guide
 
 A production integration is much more than moving data between two systems. Most of the work is agreeing what the data means, deciding how updates and errors should be handled, testing realistic scenarios, and ensuring that every message can be traced after go-live.
 

@@ -14,7 +14,7 @@ To see what changed and when, use the commit history of the module folder:
 
 **[Version history — DEVTutorial/DEVExternalIntegration commits](https://github.com/TrudAX/XppTools/commits/master/DEVTutorial/DEVExternalIntegration)**
 
-To update an existing installation, download the current source and copy the changed elements into your submodels, as described in [Getting started](./getting-started.md#installation).
+To update an existing installation, download the current source and copy the changed elements into your submodels, as described in the [installation guide](./installation.md#installation).
 
 ## Report an issue
 

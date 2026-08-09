@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
-title: Getting started
+title: Installation and first test
 description: Install the External Integration Module in a D365FO development environment and run a first test import.
 ---
 
-# Getting started
+# Installation and first test
 
 ## Prerequisites
 

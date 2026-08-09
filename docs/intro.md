@@ -41,8 +41,8 @@ The framework keeps the original content, processing status, staging data, error
 
 ## Where to go next
 
-- [How to build a D365FO integration](./build-d365fo-integration.md) — a five-step guide for business and technical teams.
-- [Getting started](./getting-started.md) — install the models and run a first test import.
+- [Integration project guide](./integration-project-guide.md) — plan, map, build, test, and measure an integration.
+- [Installation and first test](./installation.md) — install the models and run a first test import.
 - [Why External Integration](./why-external-integration/index.md) — comparison with DMF, Business Events, and Message Processor.
 - [Forms reference](./forms/setup/index.md) — every form in the module, explained.
 - [Resources](./resources.md) — the full series of step-by-step tutorials on denistrunin.com.

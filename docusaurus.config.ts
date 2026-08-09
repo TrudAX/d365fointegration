@@ -111,7 +111,7 @@ const config: Config = {
           title: 'Documentation',
           items: [
             {label: 'Introduction', to: '/docs/intro'},
-            {label: 'Getting started', to: '/docs/getting-started'},
+            {label: 'Installation and first test', to: '/docs/installation'},
             {label: 'Why External Integration', to: '/docs/why-external-integration'},
           ],
         },

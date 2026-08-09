@@ -11,7 +11,7 @@ Official Docusaurus site for the **External Integration Module for D365FO** — 
 ## Structure
 
 - `src/pages/index.tsx` + `index.module.css` — landing page (hero with retouched D365FO workspace screenshot, proof cards, 4-step "How it works", comparison columns, use-case cards, gradient CTA)
-- `docs/` — original reference docs, 3-level: intro, getting-started, why-external-integration/, forms/ (setup/ with one page per form group, operations, logs, workspace), connectors/, document-types/, resources.md, support.md
+- `docs/` — original reference docs, 3-level: intro, integration-project-guide, installation, why-external-integration/, forms/ (setup/ with one page per form group, operations, logs, workspace), connectors/, document-types/, resources.md, support.md
 - `src/theme/prism-include-languages.ts` — X++ highlighting: Prism `csharp` + exactly 4 extra keywords (`ttsbegin`, `firstonly`, `crosscompany`, `container`); `xpp` fence is an alias. Keep minimal.
 - `.github/workflows/deploy.yml` — GitHub Pages deploy on push to main
 

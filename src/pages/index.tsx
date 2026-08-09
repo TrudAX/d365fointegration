@@ -204,7 +204,7 @@ function BottomCta() {
           <p>Source, samples and documentation as your starting point.</p>
         </div>
         <div className={styles.buttonRow}>
-          <Link className={styles.buttonPrimary} to="/docs/getting-started">
+          <Link className={styles.buttonPrimary} to="/docs/installation">
             Read installation
           </Link>
           <Link
