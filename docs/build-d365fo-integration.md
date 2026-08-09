@@ -12,7 +12,7 @@ A demonstration may create a sales order in a few minutes. On a real project, ho
 
 The **External Integration** framework gives these teams a repeatable five-step process. It provides templates and built-in tools for logging, error handling, testing, and monitoring, while the project team defines the business rules.
 
-:::info Starting point
+:::tip[Starting point]
 **You have identified a business process that must exchange data between D365FO and another system.**
 :::
 
@@ -40,7 +40,7 @@ Then record the following decisions:
 - **Availability and security:** What happens when either system is unavailable, and which messages can be retried automatically.
 - **Testing:** Who can provide realistic test messages and data? Does the test data resemble production data, or is it artificial?
 
-:::tip Make end-to-end testing simple
+:::tip[Make end-to-end testing simple]
 Ask whether one person can validate the whole flow: create a document in one system, log in to the other, and check the result. If this is possible, a test can take minutes instead of a day of emails between teams. At the kickoff, agree who will provide access and which test data may be used.
 :::
 
