@@ -40,7 +40,9 @@ function Hero() {
             Microsoft Dynamics 365 SCM &amp; Finance
           </span>
           <Heading as="h1" className={styles.heroTitle}>
-            Build reliable and easy to support Dynamics 365 ERP integrations
+            Build <span className={styles.heroHighlight}>reliable</span> and{' '}
+            <span className={styles.heroHighlight}>easy to support</span>{' '}
+            Dynamics 365 ERP integrations
           </Heading>
           <p className={styles.heroSubtitle}>
             An open-source X++ framework with one repeatable model for
@@ -58,12 +60,14 @@ function Hero() {
             </Link>
           </div>
           <p className={styles.trustLine}>
-            <span>Production-proven</span>
-            <span>100% X++, no external components</span>
             <span>Free &amp; open source</span>
+            <span>100% X++, no external components</span>
+            <span>Production-proven</span>
           </p>
         </div>
-        <WorkspacePanel />
+        <div className={styles.heroVisual}>
+          <WorkspacePanel />
+        </div>
       </div>
     </section>
   );
