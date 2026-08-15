@@ -81,9 +81,9 @@ Typical uses include publishing changes to complex master data such as customers
 
 | Capability | Data Events | External Integration |
 |---|---|---|
+| Impact on the source transaction | Event processing runs inside each update and again during pre-commit, extending the source transaction time | ✅ One insert into a log table; the payload is built and sent after the transaction |
 | Field-level (horizontal) filtering | Not available — any field change raises the event | ✅ Your X++ condition decides which field changes matter |
 | Record-level (vertical) filtering | Not available — every record of the table | ✅ Any condition on the record, including company and status |
-| Impact on the source transaction | Event work runs inside the update **and** in the pre-commit stage | ✅ One insert into a log table; the payload is built and sent after the transaction |
 | Per-record visibility | No status per record | ✅ One [Export document log](../forms/logs.md#export-document-log) row per document — status, history, retries |
 | Delivery order | [One message per event; delivery order is not guaranteed](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/business-events/data-events#limitations) | ✅ Repeated updates reuse one log row; the payload built at export time contains the current data |
 | Payload | Fixed entity schema | ✅ Any format you build in X++ |

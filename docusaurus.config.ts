@@ -86,6 +86,11 @@ const config: Config = {
           label: 'Documentation',
         },
         {
+          to: '/docs/integration-project-guide',
+          position: 'left',
+          label: 'Integration Guide',
+        },
+        {
           to: '/docs/why-external-integration',
           position: 'left',
           label: 'Why External Integration',

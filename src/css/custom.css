@@ -76,13 +76,30 @@
   mask-size: contain;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1279px) {
+  .navbar__items--right .header-github-cta {
+    display: none;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1279px) {
   .navbar__title {
+    font-size: 0;
+  }
+
+  .navbar__title::after {
+    content: 'D365FO';
     font-size: 13px;
   }
 
-  .navbar__items--right .header-github-cta {
-    display: none;
+  .navbar__link {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 720px) {
+  .navbar__title {
+    font-size: 13px;
   }
 }
 
