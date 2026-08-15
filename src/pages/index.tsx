@@ -135,33 +135,78 @@ function HowItWorks() {
   );
 }
 
-const comparisons = [
+type ComparisonIconKind = 'database' | 'event' | 'message';
+
+function ComparisonIcon({kind}: {kind: ComparisonIconKind}) {
+  if (kind === 'database') {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <ellipse cx="12" cy="5" rx="8" ry="3" />
+        <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5" />
+        <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" />
+      </svg>
+    );
+  }
+
+  if (kind === 'event') {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M13 2 5.5 13h5L9.8 22 18.5 10h-5L13 2Z" />
+      </svg>
+    );
+  }
+
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 4h16v12H9l-5 4V4Z" />
+      <path d="M8 8h8M8 12h6" />
+    </svg>
+  );
+}
+
+const comparisons: Array<{
+  title: string;
+  icon: ComparisonIconKind;
+  lead: string;
+  items: string[];
+  link: string;
+  linkLabel: string;
+}> = [
   {
-    title: 'vs Data Management Framework',
+    title: 'Data Management Framework',
+    icon: 'database',
+    lead: 'Custom transactions supported',
     items: [
-      'Custom transactions supported',
       'Document linked to original file',
       'Logic not tied to data entities',
       'Native X++, no dependencies',
     ],
+    link: '/docs/why-external-integration/vs-dmf',
+    linkLabel: 'Compare with DMF',
   },
   {
-    title: 'vs Business Events',
+    title: 'Business Events',
+    icon: 'event',
+    lead: 'Minimal source-transaction overhead',
     items: [
       'Document created at export time',
       'One message per document, no duplicates',
-      'Responses can be processed',
       'Full logs, including successes',
     ],
+    link: '/docs/why-external-integration/vs-business-events',
+    linkLabel: 'Compare with Business Events',
   },
   {
-    title: 'vs Message Processor',
+    title: 'Message Processor',
+    icon: 'message',
+    lead: 'Processing and format flexibility',
     items: [
       'Enhanced logging and tracing',
       'Manual message processing',
       'Testing in ttsbegin–ttsabort',
-      'Processing and format flexibility',
     ],
+    link: '/docs/why-external-integration/vs-message-processor',
+    linkLabel: 'Compare with Message Processor',
   },
 ];
 
@@ -186,12 +231,26 @@ function WhyCompare() {
         <div className={styles.compareGrid}>
           {comparisons.map((c) => (
             <article key={c.title}>
-              <Heading as="h3">{c.title}</Heading>
-              <ul>
-                {c.items.map((i) => (
-                  <li key={i}>{i}</li>
-                ))}
-              </ul>
+              <div className={styles.compareCardHeader}>
+                <span className={styles.compareIcon}>
+                  <ComparisonIcon kind={c.icon} />
+                </span>
+                <div>
+                  <span className={styles.compareLabel}>Compared with</span>
+                  <Heading as="h3">{c.title}</Heading>
+                </div>
+              </div>
+              <div className={styles.compareCardBody}>
+                <p className={styles.compareLead}>{c.lead}</p>
+                <ul>
+                  {c.items.map((i) => (
+                    <li key={i}>{i}</li>
+                  ))}
+                </ul>
+                <Link to={c.link} className={styles.compareLink}>
+                  {c.linkLabel} →
+                </Link>
+              </div>
             </article>
           ))}
         </div>

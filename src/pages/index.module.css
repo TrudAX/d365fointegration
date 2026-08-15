@@ -317,38 +317,129 @@
 /* ---------- Comparison cards ---------- */
 
 .compareSection {
-  padding: 64px 0;
+  padding: 56px 0 60px;
   background: #f5f9fc;
   border-top: 1px solid #e4eef6;
   border-bottom: 1px solid #e4eef6;
+}
+
+.compareSection .sectionHeading {
+  margin-bottom: 28px;
 }
 
 .compareGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
+  max-width: 1180px;
+  margin: 0 auto;
 }
 
 .compareGrid article {
-  border: 1px solid var(--ei-border);
-  border-radius: 8px;
-  padding: 22px 24px;
+  --compare-accent: #5b5fc7;
+  --compare-tint: #eeeef8;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #d8e2ea;
+  border-radius: 14px;
   background: #fff;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.035);
+  box-shadow: 0 8px 22px rgba(36, 36, 36, 0.06);
+}
+
+.compareGrid article:nth-child(2) {
+  --compare-accent: #c55a11;
+  --compare-tint: #fff2e8;
+}
+
+.compareGrid article:nth-child(3) {
+  --compare-accent: var(--ei-blue);
+  --compare-tint: #eaf3fb;
+}
+
+.compareGrid article::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: var(--compare-accent);
+  content: '';
+}
+
+.compareCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 22px 14px;
+}
+
+.compareIcon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--compare-tint);
+  color: var(--compare-accent);
+}
+
+.compareIcon svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.compareGrid article:nth-child(2) .compareIcon svg {
+  fill: currentColor;
+  stroke: none;
+}
+
+.compareLabel {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ei-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
 }
 
 .compareGrid h3 {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 650;
   color: var(--ei-ink);
-  margin-bottom: 12px;
+  margin: 0;
+}
+
+.compareCardBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0 22px 22px;
+}
+
+.compareLead {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--compare-accent);
+  border-radius: 7px;
+  background: var(--compare-tint);
+  color: var(--ei-ink);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.4;
 }
 
 .compareGrid ul {
   list-style: none;
-  display: grid;
-  gap: 8px;
-  margin: 0;
+  margin: 0 0 14px;
   padding: 0;
   font-size: 13.5px;
   line-height: 1.4;
@@ -358,7 +449,9 @@
 .compareGrid li {
   display: flex;
   align-items: baseline;
-  gap: 6px;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #edebe9;
 }
 
 .compareGrid li::before {
@@ -366,6 +459,19 @@
   color: var(--ei-green);
   font-weight: 700;
   flex: none;
+}
+
+.compareLink {
+  align-self: flex-start;
+  margin-top: auto;
+  color: var(--compare-accent);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.compareLink:hover {
+  color: var(--compare-accent);
+  text-decoration: none;
 }
 
 /* ---------- Bottom CTA ---------- */
