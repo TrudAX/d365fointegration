@@ -18,13 +18,15 @@ function WorkspacePanel() {
           EI External Integration workspace — D365FO
         </span>
       </div>
-      <img
-        className={styles.panelImage}
-        src={useBaseUrl('/img/workspace-hero.png')}
-        alt="External Integration workspace in D365FO: summary tiles for import and export errors and daily volumes, with a list of inbound message sessions"
-        width={1492}
-        height={721}
-      />
+      <div className={styles.panelImageViewport}>
+        <img
+          className={styles.panelImage}
+          src={useBaseUrl('/img/workspace-hero.png')}
+          alt="External Integration workspace in D365FO: summary tiles for import and export errors and daily volumes, with a list of inbound message sessions"
+          width={1492}
+          height={721}
+        />
+      </div>
     </div>
   );
 }
@@ -73,7 +75,7 @@ const steps = [
     title: 'Design',
     text: (
       <>
-        <Link href="https://denistrunin.com/integration-checklist">
+        <Link to="/docs/integration-project-guide">
           Questionnaire
         </Link>{' '}
         for the first design meeting, mapping template, four base flows ready
@@ -167,15 +169,20 @@ function WhyCompare() {
   return (
     <section className={styles.compareSection}>
       <div className="container">
-        <Heading as="h2" className={styles.sectionTitle}>
-          Advantages over the standard tools
-        </Heading>
-        <p className={styles.sectionSub}>
-          Where the framework goes beyond what ships in the box.{' '}
-          <Link to="/docs/why-external-integration" className={styles.textLink}>
-            Read the full comparison →
-          </Link>
-        </p>
+        <div className={styles.sectionHeading}>
+          <span className={styles.kicker}>Why this framework</span>
+          <Heading as="h2" className={styles.sectionTitle}>
+            Advantages over the standard tools
+          </Heading>
+          <p className={styles.sectionSub}>
+            Where the framework goes beyond what ships in the box.{' '}
+            <Link
+              to="/docs/why-external-integration"
+              className={styles.textLink}>
+              Read the full comparison →
+            </Link>
+          </p>
+        </div>
         <div className={styles.compareGrid}>
           {comparisons.map((c) => (
             <article key={c.title}>

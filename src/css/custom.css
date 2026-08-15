@@ -76,6 +76,16 @@
   mask-size: contain;
 }
 
+@media (max-width: 720px) {
+  .navbar__title {
+    font-size: 13px;
+  }
+
+  .navbar__items--right .header-github-cta {
+    display: none;
+  }
+}
+
 /* Screenshots in docs pages */
 .markdown img {
   border: 1px solid var(--ifm-color-emphasis-300);

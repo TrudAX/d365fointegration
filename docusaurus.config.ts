@@ -73,7 +73,7 @@ const config: Config = {
       respectPrefersColorScheme: false,
     },
     navbar: {
-      title: 'External Integration',
+      title: 'External Integration for D365FO',
       logo: {
         alt: 'External Integration Module logo',
         src: 'img/logo.svg',
