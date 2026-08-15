@@ -202,7 +202,7 @@
 /* ---------- How it works (four-step stepper) ---------- */
 
 .stagesSection {
-  padding: 56px 0;
+  padding: 64px 0 72px;
 }
 
 .sectionHeading {
@@ -218,43 +218,100 @@
 .stageGrid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  max-width: 1080px;
+  gap: 20px;
+  max-width: 1180px;
   margin: 0 auto;
 }
 
 .stageGrid article {
-  padding: 0 26px;
-  border-left: 1px solid var(--ei-border);
+  --step-accent: var(--ei-blue);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 238px;
+  padding: 28px 24px 24px;
+  border: 1px solid #d8e6f1;
+  border-radius: 14px;
+  background: linear-gradient(160deg, #fff 55%, #f7fbfe 100%);
+  box-shadow: 0 8px 22px rgba(15, 108, 189, 0.07);
+}
+
+.stageGrid article:nth-child(2) {
+  --step-accent: #2878b9;
+}
+
+.stageGrid article:nth-child(3) {
+  --step-accent: #39749f;
+}
+
+.stageGrid article:nth-child(4) {
+  --step-accent: var(--ei-green);
+}
+
+.stageGrid article::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  border-radius: 14px 14px 0 0;
+  background: var(--step-accent);
+  content: '';
+}
+
+.stageGrid article:not(:last-child)::after {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  right: -24px;
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border: 1px solid #c7e0f4;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ei-blue);
+  content: '→';
+  font-size: 15px;
+  font-weight: 700;
+  transform: translateY(-50%);
+  box-shadow: 0 2px 8px rgba(15, 108, 189, 0.12);
 }
 
 .stageNumber {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 42px;
-  height: 30px;
-  padding: 0 10px;
-  border-radius: 999px;
-  background: #eaf3fb;
-  font-size: 15px;
-  font-weight: 650;
-  color: var(--ei-blue);
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--step-accent);
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
   line-height: 1;
-  margin-bottom: 12px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 14px color-mix(in srgb, var(--step-accent) 24%, transparent);
 }
 
 .stageGrid h3 {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 650;
   color: var(--ei-ink);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .stageGrid p {
-  font-size: 13.5px;
+  flex: 1;
+  font-size: 14px;
   line-height: 1.55;
   color: var(--ei-body);
-  margin-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.stageGrid .textLink {
+  align-self: flex-start;
+  margin-top: auto;
 }
 
 /* ---------- Comparison cards ---------- */
@@ -361,7 +418,11 @@
 
   .stageGrid {
     grid-template-columns: 1fr 1fr;
-    row-gap: 32px;
+    row-gap: 36px;
+  }
+
+  .stageGrid article::after {
+    display: none;
   }
 
   .compareGrid {
@@ -385,10 +446,22 @@
 
   .stageGrid {
     grid-template-columns: 1fr;
+    row-gap: 40px;
   }
 
   .stageGrid article {
-    padding: 0 0 0 20px;
+    min-height: 0;
+    padding: 26px 24px 24px;
+  }
+
+  .stageGrid article:not(:last-child)::after {
+    top: auto;
+    right: auto;
+    bottom: -34px;
+    left: 50%;
+    display: grid;
+    content: '↓';
+    transform: translateX(-50%);
   }
 
   .ctaSection {
