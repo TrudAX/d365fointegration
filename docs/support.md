@@ -30,6 +30,8 @@ A good issue includes:
 
 Questions and feature ideas are welcome in the same [issue tracker](https://github.com/TrudAX/XppTools/issues). If the question is about a specific tutorial, a comment on the corresponding [blog post](./resources.md) also works.
 
+You can also contact me directly on [LinkedIn](https://www.linkedin.com/in/denis-trunin-3b73a213/) or by email at [trud81@gmail.com](mailto:trud81@gmail.com).
+
 ## Documentation feedback
 
 If a page on this site is wrong or unclear, open an issue in the site's own repository: [TrudAX/d365fointegration](https://github.com/TrudAX/d365fointegration/issues) — documentation issues are kept separate from framework code issues.
