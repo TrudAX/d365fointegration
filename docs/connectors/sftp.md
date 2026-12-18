@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 5
 title: SFTP
 description: File exchange with external parties over SFTP - the standard channel for EDI, banks, and 3PL providers.
 ---

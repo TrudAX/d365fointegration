@@ -6,7 +6,7 @@ description: The periodic outbound message type - recurring bulk exports from D3
 
 # Outbound Periodic
 
-A periodic outbound message type produces a recurring **bulk export** — a daily on-hand file, a customer list, an EDI invoice batch. The export class extends `DEVIntegExportBulkBase` (a `RunBaseBatch` subclass), so it runs as a normal D365FO **batch job** and delivers through a [connector](../connectors/index.md) such as [SFTP](../connectors/sftp.md) or [Azure File Share](../connectors/azure-file-share.md).
+A periodic outbound message type produces a recurring **bulk export** — a daily on-hand file, a customer list, an EDI invoice batch. The export class extends `DEVIntegExportBulkBase` (a `RunBaseBatch` subclass), so it runs as a normal D365FO **batch job** and delivers through a [connector](../connectors/index.md) such as [SFTP](../connectors/sftp.md), [Azure File Share](../connectors/azure-file-share.md) or [Azure Blob Storage](../connectors/azure-blob-storage.md).
 
 ## How it works
 
@@ -96,7 +96,7 @@ class DEVIntegTutorialExportBulkInventOnhand extends DEVIntegExportBulkBase
 }
 ```
 
-`sendFileToStorage` picks the transport from the connection type — SFTP or Azure File Share — so the same class works over either. (`sendFileToStorageNotEmpty` skips sending an empty file.)
+`sendFileToStorage` picks the transport from the connection type — SFTP, Azure File Share or Azure Blob Storage — so the same class works over any of them. (`sendFileToStorageNotEmpty` skips sending an empty file.)
 
 ### Query + parameters
 

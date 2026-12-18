@@ -67,7 +67,7 @@ messageProcessResult.setProcessedCount(execution.NoOfRecords);
 
 ## Exporting
 
-The wrapper covers **import** only. For outbound data in entity shape, the simplest route is a [periodic export](../message-types/outbound-periodic.md) with `DEVIntegExportBulkSQL` reading the entity view directly — no code, and the file lands on SFTP or a file share with the framework's logging:
+The wrapper covers **import** only. For outbound data in entity shape, the simplest route is a [periodic export](../message-types/outbound-periodic.md) with `DEVIntegExportBulkSQL` reading the entity view directly — no code, and the file lands on SFTP, a file share or a blob container with the framework's logging:
 
 ```sql
 SELECT CUSTOMERACCOUNT, ORGANIZATIONNAME, PRIMARYCONTACTEMAIL FROM CUSTCUSTOMERV3ENTITY

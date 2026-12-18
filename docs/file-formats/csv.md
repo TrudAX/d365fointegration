@@ -190,7 +190,7 @@ Full class: [`DEVIntegTutorialExportBulkInventOnhand`](https://github.com/TrudAX
 | `initCSVStream()` | Opens the output stream using the message type's delimiter |
 | `writeHeaderLine(container)` | Writes a row **without** counting it as data |
 | `writeDataLine(container)` | Writes a row and increments the line counter shown in the [Export log](../forms/logs.md#export-log-bulk) |
-| `sendFileToStorage()` | Delivers to SFTP / Azure File Share — or to your browser on a **Test run** |
+| `sendFileToStorage()` | Delivers to SFTP / Azure File Share / Azure Blob Storage — or to your browser on a **Test run** |
 | `sendFileToStorageNotEmpty()` | Same, but skips delivery when no data lines were written |
 
 Values are written with `writeExp`, which quotes any value containing the delimiter, so ordinary text is safe without escaping.

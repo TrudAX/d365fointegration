@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 title: REST / Web service
 description: Direct HTTP API integration - calling external web services from D365FO and polling APIs for inbound data.
 ---

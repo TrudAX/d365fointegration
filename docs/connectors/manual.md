@@ -1,5 +1,5 @@
 ---
-sidebar_position: 7
+sidebar_position: 8
 title: Manual
 description: The manual connector - importing files and payloads by hand for testing, troubleshooting, and user-driven scenarios.
 ---

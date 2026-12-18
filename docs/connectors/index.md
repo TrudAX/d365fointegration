@@ -13,6 +13,7 @@ The framework ships with sample connectors for:
 | Connector | Typical use | Tutorial |
 |---|---|---|
 | [Azure File Share](./azure-file-share.md) | File-based exchange with on-premises or legacy systems | [File-based integration](https://denistrunin.com/xpptools-fileintegledger) |
+| [Azure Blob Storage](./azure-blob-storage.md) | The same file exchange through a blob container | Same as Azure File Share |
 | [Azure Service Bus](./azure-service-bus.md) | Message/queue-based near-real-time integration | [Service Bus integration](https://denistrunin.com/xpptools-integservbussalesjson) |
 | [SFTP](./sftp.md) | File exchange with external parties (EDI, banks, 3PL) | [Export to SFTP](https://denistrunin.com/integration-outboundsftp) |
 | [REST / Web service](./rest-web-service.md) | Direct API integration, inbound and outbound | [Event-based export](https://denistrunin.com/integration-outboundweb), [Sales import](https://denistrunin.com/integration-inboundwebsales) |

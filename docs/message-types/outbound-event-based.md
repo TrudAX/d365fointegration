@@ -166,7 +166,7 @@ public void exportWebMessage(DEVIntegExportDocumentLog _exportDocumentLog, DEVIn
 }
 ```
 
-You only need a custom load class for a custom REST/SOAP endpoint. For Azure File Share and Azure Service Bus, the framework already provides the load class — you just build the payload.
+You only need a custom load class for a custom REST/SOAP endpoint. For Azure File Share, Azure Blob Storage and Azure Service Bus, the framework already provides the load class — you just build the payload.
 
 **Azure Service Bus** — `exportServiceBusMessage` (sample: [`DEVIntegExportMessageTutorialSalesOrders`](https://github.com/TrudAX/XppTools/blob/master/DEVTutorial/DEVExternalIntegrationSamples/AxClass/DEVIntegExportMessageTutorialSalesOrders.xml)). Build the message and send it with an optional label — no custom load class needed:
 
@@ -185,7 +185,7 @@ public void exportServiceBusMessage(DEVIntegExportDocumentLog _exportDocumentLog
 }
 ```
 
-**File (Azure File Share / SFTP)** — `exportFileMessage`. Build a stream and pass it to `sendMessageFileStorageCache` with a generated file name — again, the framework provides the load class:
+**File (Azure File Share / Azure Blob Storage / SFTP)** — `exportFileMessage`. Build a stream and pass it to `sendMessageFileStorageCache` with a generated file name — again, the framework provides the load class:
 
 ```xpp
 public void exportFileMessage(DEVIntegExportDocumentLog _exportDocumentLog, DEVIntegMessagesLoadBaseType _loadCache)

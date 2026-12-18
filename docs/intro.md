@@ -29,7 +29,7 @@ The provided samples are based on real production integrations and follow consis
 Each integration combines four building blocks:
 
 1. **Message type** — defines the direction, timing, and business logic. Choose an [Inbound, Outbound Event-based, Outbound Periodic, or Service-based](./message-types/index.md) template.
-2. **Connector** — defines how the systems communicate, for example through Azure Service Bus, SFTP, Azure File Share, a REST API, AI (LLM), or manual upload. See [Connectors](./connectors/index.md).
+2. **Connector** — defines how the systems communicate, for example through Azure Service Bus, SFTP, Azure File Share, Azure Blob Storage, a REST API, AI (LLM), or manual upload. See [Connectors](./connectors/index.md).
 3. **File format** — defines how the message content is represented, for example as CSV, Excel, XML, JSON, or PDF. See [File formats](./file-formats/index.md).
 4. **Operations and logs** — provide manual testing, monitoring, error handling, reprocessing, and performance statistics.
 

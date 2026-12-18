@@ -8,7 +8,7 @@ description: The Connection types form - the central registry of external endpoi
 
 *Form: `DEVIntegConnectionType` — External integration → Setup → Connection types*
 
-The central registry of external endpoints. Each record defines a channel — Azure File Share, Azure Service Bus, SFTP, Web service (REST), or an AI endpoint — with its host/URL, timeout, and credentials.
+The central registry of external endpoints. Each record defines a channel — Azure File Share, Azure Blob Storage, Azure Service Bus, SFTP, Web service (REST), or an AI endpoint — with its host/URL, timeout, and credentials.
 
 ![Connection types form](../img/connection-types.png)
 
@@ -28,4 +28,4 @@ For local testing scenarios you can create a *Manual* connection that requires n
 
 ## Related
 
-- Connector-specific setup notes: [Azure File Share](../../connectors/azure-file-share.md), [Azure Service Bus](../../connectors/azure-service-bus.md), [SFTP](../../connectors/sftp.md), [REST / Web service](../../connectors/rest-web-service.md), [AI (LLM)](../../connectors/ai-llm.md).
+- Connector-specific setup notes: [Azure File Share](../../connectors/azure-file-share.md), [Azure Blob Storage](../../connectors/azure-blob-storage.md), [Azure Service Bus](../../connectors/azure-service-bus.md), [SFTP](../../connectors/sftp.md), [REST / Web service](../../connectors/rest-web-service.md), [AI (LLM)](../../connectors/ai-llm.md).

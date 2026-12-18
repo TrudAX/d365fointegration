@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 7
 title: AI (LLM)
 description: Using large language models to read unstructured documents - PDF invoice and purchase order recognition in D365FO.
 ---

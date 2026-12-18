@@ -10,7 +10,7 @@ An inbound message type brings external data **into** D365FO. Every file, queue 
 
 ## How it works
 
-1. A **Load** batch job reads the source (file share, queue, or web service) and, for each item, creates a record in [Incoming messages](../forms/operations.md#incoming-messages) with status *Ready* and the payload attached. Files are moved to an **Archive** folder — there is no error folder, because failures stay visible in the message log.
+1. A **Load** batch job reads the source (file share, blob container, queue, or web service) and, for each item, creates a record in [Incoming messages](../forms/operations.md#incoming-messages) with status *Ready* and the payload attached. Files are moved to an **Archive** folder — there is no error folder, because failures stay visible in the message log.
 2. A **Process** step calls your class's `processMessage()` for each unprocessed message. It runs **outside a transaction**, so the class decides the transaction boundary — one per message, per journal, or per line.
 3. Processing is two steps: first **parse** the payload into a staging table, then **create** the D365FO document from staging. The message ends as *Processed*, or *Error* with a log.
 

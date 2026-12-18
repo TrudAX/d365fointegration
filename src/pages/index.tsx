@@ -92,7 +92,7 @@ const steps = [
   {
     n: '02',
     title: 'Load',
-    text: 'Sample connectors: Azure Service Bus, SFTP, Azure File Share, REST API, AI (LLM), manual upload.',
+    text: 'Sample connectors: Azure Service Bus, SFTP, Azure File Share, Azure Blob Storage, REST API, AI (LLM), manual upload.',
     link: '/docs/connectors',
     linkLabel: 'Connectors',
   },

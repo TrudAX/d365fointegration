@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 title: Azure Service Bus
 description: Queue-based integration with Azure Service Bus for near-real-time message exchange with D365FO.
 ---

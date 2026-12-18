@@ -5,7 +5,7 @@ description: Payload formats supported by the External Integration Module - CSV,
 
 # File formats
 
-A connector delivers **bytes**; the processing class decides how to read them. The format is therefore independent from both the [message type](../message-types/index.md) and the [connector](../connectors/index.md) — the same CSV parser works whether the file arrived over [SFTP](../connectors/sftp.md), from an [Azure File Share](../connectors/azure-file-share.md), or was [uploaded by hand](../connectors/manual.md) during testing.
+A connector delivers **bytes**; the processing class decides how to read them. The format is therefore independent from both the [message type](../message-types/index.md) and the [connector](../connectors/index.md) — the same CSV parser works whether the file arrived over [SFTP](../connectors/sftp.md), from an [Azure File Share](../connectors/azure-file-share.md) or [Blob Storage](../connectors/azure-blob-storage.md) container, or was [uploaded by hand](../connectors/manual.md) during testing.
 
 | Format | Read with | Write with | Page |
 |---|---|---|---|
@@ -23,7 +23,7 @@ A connector delivers **bytes**; the processing class decides how to read them. T
 An inbound message stores its payload once, and exposes it two ways:
 
 ```xpp
-// binary payload — files from SFTP, Azure File Share, manual upload
+// binary payload — files from SFTP, Azure File Share, Azure Blob Storage, manual upload
 System.IO.MemoryStream fileStream = messageTable.getFileStream();
 
 // text payload — Service Bus messages, REST responses
